@@ -1,0 +1,4 @@
+# app-ads.txt for Bhera Arc (Smart Tools Apps)
+# Replace or paste your authorized seller lines from AppLovin MAX / AdMob below:
+# Example:
+# applovin.com, YOUR_ACCOUNT_ID, DIRECT
